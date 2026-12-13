@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-06T23:00:00.357Z",
+  "lastRun": "2026-12-13T23:00:00.570Z",
   "seenRepos": [
     "n8n-io/n8n",
     "google-gemini/gemini-cli",
@@ -155,6 +155,17 @@
     "Devin-AXIS/iPolloWork",
     "modelcontextprotocol/csharp-sdk",
     "code-yeongyu/lazycodex",
-    "anthropics/formal-math"
+    "anthropics/formal-math",
+    "team886/findagent-mcp",
+    "BotHireAgent/BotHireMCPServer",
+    "neoninnovationlab/neon-mcp-gateway",
+    "daedalusdevelopmentgroup/ddg-agent-payable-services",
+    "forgemeshlabs/anomaly-mcp",
+    "2s-io/sdk",
+    "forgemeshlabs/utility-grid-mcp",
+    "giorgio44/gateonai-mcp-server",
+    "GTCC777/pulsenetwork-mcp",
+    "VoltAgent/claude-code-skills",
+    "bladejava/blade"
   ]
 }
