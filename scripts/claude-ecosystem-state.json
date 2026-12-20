@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-13T23:00:00.570Z",
+  "lastRun": "2026-12-20T23:00:05.376Z",
   "seenRepos": [
     "n8n-io/n8n",
     "google-gemini/gemini-cli",
@@ -166,6 +166,11 @@
     "giorgio44/gateonai-mcp-server",
     "GTCC777/pulsenetwork-mcp",
     "VoltAgent/claude-code-skills",
-    "bladejava/blade"
+    "bladejava/blade",
+    "mvanhorn/last30days-skill",
+    "anthropics/rattle",
+    "gamedev-skills/awesome-gamedev-agent-skills",
+    "anthropics/sandbox-runtime",
+    "PopostAI/popost"
   ]
 }
